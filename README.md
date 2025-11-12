@@ -1,0 +1,2 @@
+# Autonomous-Agri-Rover-Path-Planning-using-LiDAR-and-ML-Based-Segmentation
+• Developed an optimized area-coverage algorithm for crop farming, outperforming existing methods in efficiency and precision. • Implemented 3D-LiDAR plane segmentation via RANSAC Region Growing ML algorithm, achieving 99.98% accuracy at 50% reduced runtime. • Executed autonomous rover path planning with 100% land coverage and 10% overlap,.
